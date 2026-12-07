@@ -1,295 +1,353 @@
-<!-- ========================= -->
-<!--        HEADER             -->
-<!-- ========================= -->
 
-<p align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:0F172A,100:00CFFF&text=KALIZA%20ESTHER&fontColor=ffffff&fontSize=48&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20•%20Technical%20Lead%20•%20UI%2FUX%20Designer&descAlignY=58"
-  />
-</p>
 
-<!-- 🎤 Singing Girl -->
+\<!-- ========================================================= -->
 
-<p align="center">
-  <img
-    src="./assets/Esther.png"
-    width="220"
-    alt="Girl singing"
-  />
-</p>
+\<!--                 KALIZA ESTHER | GITHUB README             -->
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1200&color=00CFFF&center=true&vCenter=true&width=850&lines=Building+meaningful+digital+products.;Technical+Lead+%40+RareBridge.;Full+Stack+Developer.;UI%2FUX+Designer.;Always+Learning+%26+Building+🚀"
-  />
-</p>
+\<!--                 MIDNIGHT LAVENDER EDITION                  -->
 
-<p align="center">
-  <a href="mailto:kalizaesther5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-00CFFF?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+\<!-- ========================================================= -->
 
-  <a href="https://github.com/Kaliza-e">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+\<div align="center">
 
-  <a href="https://www.linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=240&color=0:090615,35:241044,70:5426A8,100\:AA78FF&text=KALIZA%20ESTHER&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Technical%20Lead%20%E2%80%A2%20UI%2FUX%20Designer&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=240\&color=0:090615,35:241044,70:5426A8,100\:AA78FF\&text=KALIZA%20ESTHER\&fontColor=FFFFFF\&fontSize=58\&fontAlignY=38\&desc=Software%20Engineer%20%E2%80%A2%20Technical%20Lead%20%E2%80%A2%20UI%2FUX%20Designer\&descSize=16\&descAlignY=60\&animation=fadeIn)" />
 
----
+\<br/>
+
+### ✦ Building with purpose. Creating with curiosity. ✦
+
+**Full-Stack Developer | Technical Lead | Product Designer**
+
+*Turning ideas into thoughtful digital experiences and technology that solves real problems.*
+
+\<br/>
+
+\<a href="[https://kaliza-esther.vercel.app/](https://kaliza-esther.vercel.app/)">
+\<img src="[https://img.shields.io/badge/Explore%20My%20Portfolio-9B6DFF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore%20My%20Portfolio-9B6DFF?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:kalizaesther5\@gmail.com">
+\<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Connect-201638?style=for-the-badge&logo=gmail&logoColor=white"/>
+\</a>
+\<a href="[https://github.com/Kaliza-e](https://github.com/Kaliza-e)">
+\<img src="[https://img.shields.io/badge/GitHub-18141F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-18141F?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1300&color=C5A3FF&center=true&vCenter=true&width=750&lines=I+build+things+that+matter.;Designing+with+empathy.+Engineering+with+purpose.;Curiosity+into+code.+Ideas+into+impact.;Dream+big.+Code+better.+Keep+creating](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=19\&pause=1300\&color=C5A3FF\&center=true\&vCenter=true\&width=750\&lines=I+build+things+that+matter.;Designing+with+empathy.+Engineering+with+purpose.;Curiosity+into+code.+Ideas+into+impact.;Dream+big.+Code+better.+Keep+creating)." />
+
+\</div>
 
 ---
 
-# 👋 About Me
+\<div align="center">
 
-I'm **Kaliza Esther**, a Software Engineer from **Rwanda 🇷🇼** who enjoys turning ideas into useful digital products.
+## 01 — THE PERSONA
 
-I work across:
+### Hello, I'm Kaliza Esther. 💜
 
-- 💻 Full Stack Development
-- ⚙️ Backend Engineering
-- 🎨 UI/UX & Product Design
-- 📱 Mobile Development
-- 🤖 AI & Emerging Technology
+*An engineer by curiosity, a creator by passion, and a believer in purposeful innovation.*
 
-I’m especially interested in technology that creates **real-world impact**.
+\</div>
 
----
+I'm a software developer and technical lead studying at **Rwanda Coding Academy 🇷🇼**.
 
-# 🚀 What I'm Working On
+I enjoy working at the intersection of engineering, design, and problem-solving — building full-stack web applications, mobile platforms, backend APIs, and human-centered digital experiences.
 
-<p align="center">
+I believe technology should do more than work. It should make things easier, open opportunities, connect people, and create meaningful impact.
 
-| 🛡️ RareBridge | 📚 Tour | 🌍 OpportunityMap | 💊 E-Pharmacy |
-|:---:|:---:|:---:|:---:|
-| Technical Lead | Full Stack Developer | UI/UX & Tech Lead | Backend Developer |
+**A little about what drives me:**
 
-</p>
+- 🧠 Exploring ideas and turning them into working products.
+- 🎨 Creating thoughtful, intuitive user experiences.
+- ⚙️ Building reliable backend systems and scalable applications.
+- 🤖 Exploring AI and emerging technologies.
+- 🌍 Using technology to address real-world challenges.
+- ✨ Growing through collaboration, experimentation, and continuous learning.
 
----
-
-# 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,php,c,cpp" />
-</p>
-
-### 🌐 Frontend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-</p>
-
-### ⚙️ Backend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" />
-</p>
-
-### 🗄️ Databases
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
-
-### 📱 Mobile & Design
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,figma" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Canva-Design-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-</p>
-
-### 🔧 Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+> *"The best technology is not just innovative. It makes a difference in someone's life."*
 
 ---
 
-# 🌟 Featured Projects
+\<div align="center">
 
-### 🛡️ RareBridge
-**Rare disease information platform**
+## 02 — THE TECHNICAL ARSENAL
 
-Helping families access understandable and trustworthy rare disease information.
+### My Tools & Technologies
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Figma`
+*The technologies I use to transform ideas into products.*
 
----
+\</div>
 
-### 📚 Tour
-**Research & education platform**
+### 💻 Languages & Programming
 
-A platform for discovering, publishing, and sharing research.
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=js,ts,java,python,c,cpp,php&theme=dark](https://skillicons.dev/icons?i=js,ts,java,python,c,cpp,php\&theme=dark)" />
+\</p>
 
-`Next.js` `NestJS` `PostgreSQL`
+### 🌐 Frontend Engineering
 
----
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite\&theme=dark)" />
+\</p>
 
-### 🌍 OpportunityMap
-**Global opportunities platform**
+### ⚙️ Backend Engineering
 
-Connecting young people with educational, career, and leadership opportunities.
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,spring&theme=dark](https://skillicons.dev/icons?i=nodejs,express,nestjs,spring\&theme=dark)" />
+\</p>
 
-`React` `Next.js` `Figma`
+### 🗄️ Databases & Data Infrastructure
 
----
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma\&theme=dark)" />
+\</p>
 
-### 💊 Rwanda National E-Pharmacy
-**Digital pharmacy infrastructure**
+### 🎨 UI/UX & Product Design
 
-Backend services for medicine availability and digital pharmacy systems.
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=figma,ps&theme=dark](https://skillicons.dev/icons?i=figma,ps\&theme=dark)" />
+\</p>
 
-`NestJS` `Prisma` `PostgreSQL`
+### ☁️ DevOps & Development Tools
 
----
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,vercel,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vercel,vscode\&theme=dark)" />
+\</p>
 
-### 💧 IsokoSense
-**IoT water monitoring**
+### 🔌 Hardware & Emerging Technology
 
-Monitoring water quality through sensors, dashboards, and alerts.
-
-`IoT` `Sensors` `Analytics`
-
----
-
-### 🚨 SecureShake
-**Emergency mobile application**
-
-Rapid emergency alerts and communication.
-
-`React Native` `APIs`
-
----
-
-# 💡 Areas of Interest
-
-<p align="center">
-
-🤖 **Artificial Intelligence**  
-❤️ **Digital Health**  
-📚 **Research & Education**  
-⚙️ **System Architecture**  
-📱 **Mobile Engineering**  
-☁️ **Cloud & DevOps**  
-🌍 **Social Impact Technology**  
-🎨 **UI/UX & Product Design**  
-🛰️ **IoT**
-
-</p>
+\<p align="center">
+\<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/IoT-6D4AFF?style=for-the-badge&logo=internetofthings&logoColor=white](https://img.shields.io/badge/IoT-6D4AFF?style=for-the-badge\&logo=internetofthings\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Embedded%20Systems-27213C?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Embedded%20Systems-27213C?style=for-the-badge\&logo=raspberrypi\&logoColor=white)"/>
+\</p>
 
 ---
 
-# 🎓 Education
+\<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rwanda%20Coding%20Academy-Computer%20Science%20%26%20Software%20Engineering-112250?style=for-the-badge"/>
-</p>
+## 03 — EXPERIENCE & LEADERSHIP
 
----
+### Beyond Writing Code
 
-# 🏆 Achievement
+*Building products, contributing to teams, and growing through real-world engineering.*
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Yale%20Young%20African%20Scholars-YYAS-00CFFF?style=for-the-badge"/>
-</p>
+\</div>
 
-College preparation & leadership program.
+| Role                            | Organization         | Period         |
+| ------------------------------- | -------------------- | -------------- |
+| Full-Stack Developer            | TOUR — Between Minds | 2026 – Present |
+| Technical Lead                  | RareBridge           | 2026 – Present |
+| Backend Engineer                | Rwanda E-Pharmacy    | 2025 – 2026    |
+| Technical Lead & UI/UX Designer | OpportunityMap       | 2025 – 2026    |
 
----
+### ✦ What I Do
 
-# 📊 GitHub Analytics
+**Technical Leadership**
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Kaliza-e&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaliza-e&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-  />
-</p>
+Helping teams translate ideas into technical direction, architecture, and working products.
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Kaliza-e&theme=tokyonight&hide_border=true"
-    width="70%"
-  />
-</p>
+**Full-Stack Engineering**
+
+Building responsive applications, REST APIs, database systems, and complete product experiences.
+
+**Product & UI/UX Design**
+
+Transforming user needs into thoughtful interfaces, prototypes, and accessible experiences.
+
+**Problem Solving**
+
+Exploring practical ways to apply technology to healthcare, education, research, and community challenges.
 
 ---
 
-# 📈 Contribution Activity
+\<div align="center">
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Kaliza-e&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-  />
-</p>
+## 04 — SELECTED CREATIONS
+
+### Things I've Helped Bring to Life
+
+*Every project starts with an idea. The interesting part is turning it into something useful.*
+
+\</div>
+
+### 🚌 01. Movia
+
+**Full-Stack Transportation Platform**
+
+A transportation platform featuring bus tracking, route management, online ticket booking, and fleet management analytics.
+
+`React` `Spring Boot` `PostgreSQL` `JWT` `Leaflet` `WebSockets` `Docker`
+
+### 🛡️ 02. RareBridge
+
+**Digital Health & Rare Disease Information**
+
+A health-information initiative connecting rare-disease patients, caregivers, and families with verified resources, specialist discovery, and community support.
+
+`React` `Vite` `TypeScript` `Tailwind CSS` `NestJS` `Prisma` `PostgreSQL`
+
+### 📚 03. TOUR — Between Minds
+
+**Research & Publishing Platform**
+
+A research publishing platform designed to streamline paper submissions, peer feedback, administrative reviews, and knowledge discovery.
+
+`Next.js` `React` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Cloudinary`
+
+### 🏦 04. Terimbere Cooperative
+
+**Cooperative Management Platform**
+
+Digitizing cooperative operations, including member savings, loan administration, contributions, and financial reporting.
+
+`React` `TypeScript` `Spring Boot` `PostgreSQL` `Recharts`
+
+### 🍲 05. Foodly
+
+**Recipe Discovery & Sharing**
+
+A platform where people discover dishes, share recipes, build personal collections, and save their favourites.
+
+`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
+
+### 🎵 06. Musica
+
+**Music Streaming Experience**
+
+A modern music platform featuring artist discovery, playlists, top tracks, an in-app player, and premium tiers.
+
+`React` `GSAP` `Lenis` `Node.js` `Express` `MongoDB`
+
+### 🌍 07. Isonga Connect
+
+**Community Information & Engagement**
+
+Connecting residents with local leaders through location-based community updates and announcements.
+
+*Your community. Your updates.*
+
+`Next.js` `React` `TypeScript` `NestJS` `Prisma` `PostgreSQL`
+
+\<div align="center">
+
+\<a href="[https://kaliza-esther.vercel.app/](https://kaliza-esther.vercel.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+
+\</div>
 
 ---
 
-# 🐍 Contribution Snake
+\<div align="center">
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-</p>
+## 05 — BEYOND THE CODE
 
----
+### Interests, Curiosity & Innovation
 
-# 🤝 Let's Build Something
+\</div>
 
-Have an interesting idea, project, startup, research opportunity, or collaboration?
-
-**I'd love to hear from you.**
-
-<p align="center">
-
-<a href="mailto:kalizaesther5@gmail.com">
-  <img src="https://img.shields.io/badge/📧%20Email-Let's%20Talk-00CFFF?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/Kaliza-e">
-  <img src="https://img.shields.io/badge/💻%20GitHub-Kaliza--e-181717?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com">
-  <img src="https://img.shields.io/badge/💼%20LinkedIn-Let's%20Connect-0077B5?style=for-the-badge"/>
-</a>
-
-<a href="https://youtube.com/@kalizaesther8368">
-  <img src="https://img.shields.io/badge/▶%20YouTube-Subscribe-FF0000?style=for-the-badge"/>
-</a>
-
-</p>
-
-<p align="center">
-  <strong>🚀 Open to collaborations, opportunities, and meaningful projects.</strong>
-</p>
+| Area                       | What interests me                                     |
+| -------------------------- | ----------------------------------------------------- |
+| 🤖 Artificial Intelligence | Intelligent systems and human-centered AI             |
+| ❤️ Digital Health          | Technology that improves access to health information |
+| 📚 Research & Education    | Making knowledge and opportunities more accessible    |
+| ☁️ Cloud & DevOps          | Infrastructure, deployment, and system reliability    |
+| 📱 Mobile Engineering      | Useful applications for everyday life                 |
+| 🎨 Product Design          | Beautiful, intuitive, user-centered experiences       |
+| 🌍 Social Impact           | Building technology that serves communities           |
+| 🔌 IoT                     | Connecting physical systems with digital intelligence |
 
 ---
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,100:0B1020&height=120&section=footer"
-  />
-</p>
+\<div align="center">
 
-<p align="center">
-  <strong>✨ Building · Learning · Creating Impact ✨</strong>
-</p>
+## 06 — LEARNING & GROWING
+
+### A Journey of Continuous Discovery
+
+\</div>
+
+🎓 **Rwanda Coding Academy**
+
+Advanced Level — Software Development
+2024 – 2027
+
+🏅 **Yale Young African Scholars (YYAS)**
+
+College preparation, leadership, and academic development.
+
+🌱 **Always exploring**
+
+System design • Cloud technologies • DevOps • AI • Software architecture
+
+---
+
+\<div align="center">
+
+## 07 — GITHUB ACTIVITY
+
+### A Little Snapshot of My Coding Journey
+
+\<br/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Kaliza-e&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090615&title_color=C5A3FF&icon_color=AA78FF&text_color=E8DFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Kaliza-e\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=090615\&title_color=C5A3FF\&icon_color=AA78FF\&text_color=E8DFFF\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Kaliza-e&layout=compact&theme=tokyonight&hide_border=true&bg_color=090615&title_color=C5A3FF&text_color=E8DFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaliza-e\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=090615\&title_color=C5A3FF\&text_color=E8DFFF)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Kaliza-e&theme=tokyonight&hide_border=true&background=090615&ring=AA78FF&fire=C5A3FF&currStreakLabel=C5A3FF](https://streak-stats.demolab.com?user=Kaliza-e\&theme=tokyonight\&hide_border=true\&background=090615\&ring=AA78FF\&fire=C5A3FF\&currStreakLabel=C5A3FF)" />
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Kaliza-e&bg_color=090615&color=C5A3FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Kaliza-e\&bg_color=090615\&color=C5A3FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 08 — A LITTLE MORE ABOUT ME
+
+*Because there's more to a person than their tech stack.*
+
+🎶 Music is part of my world.
+✝️ My faith keeps me grounded.
+💡 I enjoy discovering new ideas.
+🌱 I'm always learning something.
+❤️ I believe kindness and technology can make a difference.
+
+\<br/>
+
+**Dream Big. Code Better. Pray More.**
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 09 — LET'S CREATE SOMETHING MEANINGFUL
+
+### Have an idea? Let's bring it to life.
+
+I'm interested in meaningful collaborations, innovative projects, research opportunities, and conversations with people who love building things that matter.
+
+\<br/>
+
+\<a href="mailto\:kalizaesther5\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL%20ME-9B6DFF?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL%20ME-9B6DFF?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/kaliza-esther](https://www.linkedin.com/in/kaliza-esther)"> \<img src="[https://img.shields.io/badge/LINKEDIN-201638?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-201638?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/Kaliza-e](https://github.com/Kaliza-e)"> \<img src="[https://img.shields.io/badge/GITHUB-18141F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-18141F?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://instagram.com/kaliz_a1108](https://instagram.com/kaliz_a1108)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-6D3AA8?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-6D3AA8?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a> \<a href="[https://youtube.com/@kalizaesther8368](https://youtube.com/@kalizaesther8368)"> \<img src="[https://img.shields.io/badge/YOUTUBE-241044?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YOUTUBE-241044?style=for-the-badge\&logo=youtube\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0\:AA78FF,50:5426A8,100:090615](https://capsule-render.vercel.app/api?type=waving\&height=130\&section=footer\&color=0\:AA78FF,50:5426A8,100:090615)"/>
+
+### ✦ Building. Learning. Creating Impact. ✦
+
+*Thanks for stopping by. There's always something new to create.*
+
+\<sub>Made with 💜, curiosity, and a little too much coffee.\</sub>
+
+\</div>
